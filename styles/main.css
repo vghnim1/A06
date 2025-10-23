@@ -1,0 +1,56 @@
+:root {
+    --accent-color: #800000;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a:hover, a:focus {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+    color: var(--accent-color);
+}
+
+h3 {
+    font-size: 105%;
+}
+
+header {
+    h2 {
+        font-size: 170%;
+        padding-left: 30px;
+    }
+
+    h3 {
+        font-size: 130%;
+        font-style: italic;
+        padding-left: 30px;
+    }
+
+    img {
+        float: left;
+    }
+}
+
+main {
+    clear: left;
+}
+
+footer {
+    p {
+        text-align: center;
+    }
+}
+
+.large {
+    font-size: 125%;
+}
